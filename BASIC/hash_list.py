@@ -4,6 +4,7 @@ m=[10,111,9,5,67,2]
 hash_list=[0]*11
 for num in n:
     hash_list[num]+=1
+    
 for num in m:
     if num<1 or num>10:
         print(0)
